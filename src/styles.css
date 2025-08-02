@@ -1,0 +1,44 @@
+#heading{
+    text-align: center;
+}
+
+#inputbox{
+    justify-content: center;
+}
+
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+button {
+  height: 50px;
+  width: calc(25% - 7.5px);
+  font-size: 20px;
+  border: 2px solid black;
+  border-radius: 8px;
+  background-color: #f0f0f0;
+  cursor: pointer;
+  margin-top: 5px;
+}
+
+.calculator-container {
+  width: 300px;
+  margin: 50px auto;
+  text-align: center;
+  font-family: serif;
+}
+
+input {
+  width: 200px;
+  height: 25px;
+  font-size: 16px;
+}
+
+.result-display {
+  font-size: 20px;
+  margin: 10px 0;
+  color: #878686;
+}
